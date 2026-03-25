@@ -51,14 +51,7 @@ This repository is intended for binary distribution and product documentation.
 
 ## Installation
 
-### For End Users (.exe App)
 
-1. Open the latest GitHub release page.
-2. Download one of these assets:
-- `VaultShell-x.y.z-installer.exe` for normal installation.
-- `VaultShell-x.y.z-portable.exe` for no-install portable use.
-3. Run the `.exe` file.
-4. Launch VaultShell and create your master password on first run.
 
 ### For Developers (Run From Source)
 
